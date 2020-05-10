@@ -1,0 +1,1 @@
+Vladyslav V. timber frame engineer + Revit designer https://www.upwork.com/o/profiles/users/~018f8a47843e277650/
