@@ -10,3 +10,10 @@ Bog fra SBI, Småhuse – klimaskærmen SBi-anvisning 267: https://bibliotek.kk.
 lindab.dk
 
 https://www.kingspan.com/dk/da-dk
+
+## Materialer
+
+### Glas
+
+https://klarvinduer.dk
+https://www.sparvinduer.dk
