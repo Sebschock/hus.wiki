@@ -6,3 +6,6 @@
 ![019-LetvAeg-med-Pavatex-mod-fundament-1](https://user-images.githubusercontent.com/6289019/94541333-c2427180-0247-11eb-914e-e507e0369c5f.png)
 
 [montage-ydervaegge.pdf](https://github.com/Sebschock/hus/files/4605607/montage-ydervaegge.pdf)
+
+
+<img width="1029" alt="Skærmbillede 2020-10-01 kl  18 14 08" src="https://user-images.githubusercontent.com/6289019/94835406-f49fca80-0411-11eb-8dbb-c5630a4cedc0.png">
