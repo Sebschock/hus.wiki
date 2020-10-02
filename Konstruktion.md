@@ -1,6 +1,7 @@
 ## Tools:
 [Makita 7104L](https://www.verkter.dk/kjedestemmer-makita-7104l.html)
 
+[Krydslaser](https://www.10-4.dk/varer/elvaerktoj/linjelaser/Bosch-krydslaser-7438725)
 
 [Paslode gassømpistol](https://www.10-4.dk/varer/elvaerktoj/sompistol/Paslode-gassompistol-34gr-1654640)
 
