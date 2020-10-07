@@ -1,3 +1,9 @@
+## Energiramme:
+30 + (1000/A) kWh pr. kvadratmeter pr. år
+
+160 kvm: 36.25
+
+https://www.lkhraadgivning.dk/energiramme-varmetabsberegning/
 
 ## Ydervægge
 
