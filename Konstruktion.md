@@ -3,6 +3,8 @@
 [Ryoba 330](https://www.dorchdanola.dk/brands/tools-from-japan/dr-zsh309306.html)
 
 ## Tools:
+[LEAD CNC](https://makersupplies.dk/en/c-beam-machines/396-c-beam-machines-lead-cnc-1000x1000mm-black.html)
+
 [Makita 7104L](https://www.verkter.dk/kjedestemmer-makita-7104l.html)
 
 [Krydslaser](https://www.10-4.dk/varer/elvaerktoj/linjelaser/Bosch-krydslaser-7438725)
