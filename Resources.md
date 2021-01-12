@@ -4,6 +4,9 @@ Vladyslav V. timber frame engineer + Revit designer https://www.upwork.com/o/pro
 
 Bog fra SBI, Småhuse – klimaskærmen SBi-anvisning 267: https://bibliotek.kk.dk/ting/object/870970-basis%3A52986486
 
+## Ingeniør
+
+https://www.calceku.dk/om-calceku/
 
 ## Paneler / kasetter 
 
