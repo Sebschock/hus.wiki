@@ -7,6 +7,10 @@ https://www.lkhraadgivning.dk/energiramme-varmetabsberegning/
 
 ## Ydervægge
 
+
+## Vinduer
+https://www.kronevinduer.dk
+
 ## Tag
 
 ## Loft
