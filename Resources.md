@@ -7,7 +7,8 @@ Bog fra SBI, Småhuse – klimaskærmen SBi-anvisning 267: https://bibliotek.kk.
 ## Ingeniør
 
 https://www.calceku.dk/om-calceku/
-https://abclausen.dk/ydelser/privat/nedrivning-af-vaeg/nedrivning-af-bindingsvaerk/bindingsvaerk/
+
+https://abclausen.dk/ydelser/ekspertisecenter-for-traekonstruktioner/#kontakt
 
 ## Paneler / kasetter 
 
