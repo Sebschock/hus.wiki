@@ -1,8 +1,10 @@
 ## Krav:
 
 - [ ] [1.3.1.4 Dokumentation for brandforhold](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav)
+- [ ] [6.1](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Udarbejdelse-af-DKV-plan#f10f524e-3f76-478c-b496-8c928c3d3036) For enfamiliehuse skal der udarbejdes en DKV-plan (drift-, kontrol- og vedligeholdelsesplan)
 - [ ] Statiske beregninger
 - [ ] Energiberegninger
+
 
 ### Energiforbrug:
 30 + (1000/A) kWh pr. kvadratmeter pr. år [§ 259](https://bygningsreglementet.dk/Tekniske-bestemmelser/11/Krav/259#3550a30e-9044-4790-9dcb-d6318366fc41)
@@ -24,6 +26,8 @@ Krav for at leve op til [præ-accepterede løsning](https://bygningsreglementet.
 | indvendig Vægbeklædning [4.8](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Indvendige-overflader#69570296-89a3-4cc1-b66b-a209c5aaf16e)                | K1 10 D-s2, d2 [kl. 2 beklædning]                                                            | K 1 10 D-s2, d2 [kl. 2 beklædning]             |
 | Udvendige vægbeklædning [4.3](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Udvendige-vægoverflader#e7d47feb-27d8-43ed-8461-7c8f3a8e6f5e)                | K1 10 D-s2,d2 [kl. 2 beklædning] eller ydervæg med overfladeklasse D-s2,d2 [kl. B materiale] | K1 10 B-s1, d0 [kl. 1 beklædning]              |
 | Udvendige tagdækning  [4.4](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Tagdækning#d2582a31-e7ff-4f9f-8a55-27cc7f97895f)                  | Ingen krav  | Ingen krav       
+
+BD 60: f.eks. to lag gips, lægter i træ eller stål med isolering imellem + to lag gips 
 
 ### Konstruktioner:
 
