@@ -9,6 +9,8 @@
 Anvendelseskategori 4 [§ 85](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav/84_86#3c89e7b4-5031-47bc-a705-c10d5aba3e98)
 Risikoklassen 1 [§ 86](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav/84_86#3c89e7b4-5031-47bc-a705-c10d5aba3e98)
 
+Krav for at leve op til [præ-accepterede løsning](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse)
+
 |                                         | 1 etage                                                                                      | 2 etager Højde til gulv i øverste etage < 5.1m |
 |-----------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------|
 | Bygningsdele i bygningens øverste etage | R 30 [BD 30]                                                                                 | R 30 [BD 60]                                   |
