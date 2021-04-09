@@ -1,5 +1,9 @@
 ## Krav:
 
+- [ ] [1.3.1.4 Dokumentation for brandforhold](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav)
+- [ ] Statiske beregninger
+- [ ] Energiberegninger
+
 ### Energiforbrug:
 30 + (1000/A) kWh pr. kvadratmeter pr. år [§ 259](https://bygningsreglementet.dk/Tekniske-bestemmelser/11/Krav/259#3550a30e-9044-4790-9dcb-d6318366fc41)
 
