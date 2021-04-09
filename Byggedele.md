@@ -6,7 +6,8 @@
 160 kvm: 36.25 kWH/m2
 
 ### Brand:
-Anvendelseskategori 4
+Anvendelseskategori 4 [§ 85](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav/84_86#3c89e7b4-5031-47bc-a705-c10d5aba3e98)
+Risikoklassen 1 [§ 86](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav/84_86#3c89e7b4-5031-47bc-a705-c10d5aba3e98)
 
 |                                         | 1 etage                                                                                      | 2 etager Højde til gulv i øverste etage < 5.1m |
 |-----------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------|
@@ -23,7 +24,13 @@ Anvendelseskategori 4
 ### Ventilation:
 
 ### Lyd:
-Skal overholde klasse C i DS 490
+Skal overholde klasse C i DS 490 [§ 369](https://bygningsreglementet.dk/Tekniske-bestemmelser/17/Krav/369_373#ed3466eb-01dd-4fab-89e6-d0658e30078c)
+
+|                                     | db   |
+|-------------------------------------|------|
+| Mellem bolig og rum udenfor boligen | ≥ 55 |
+| Mellem fælles opholdsrum indbyrdes  | ≥ 55 |
+| Dør mellem bolig og fællesrum       | ≥ 32 |
 
 ## Ydervægge
 
