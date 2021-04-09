@@ -19,11 +19,11 @@ Krav for at leve op til [præ-accepterede løsning](https://bygningsreglementet.
 |-----------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------|
 | Bygningsdele i bygningens øverste etage | R 30 [BD 30]                                                                                 | R 30 [BD 60]                                   |
 | Øvrige bærende bygningsdele             | R 60 [BD 60]                                                                                 | R 60 [BD 60]                                   |
-| Trappe                                  | D-s2,d2 [kl. B materiale]                                                                    | D-s2,d2 [kl. B materiale]                      |
-| indvendig loftbeklædning                | K1 10 D-s2, d2 [kl. 2 beklædning]                                                            | K 1 10 D-s2, d2 [kl. 2 beklædning]             |
-| indvendig Vægbeklædning                 | K1 10 D-s2, d2 [kl. 2 beklædning]                                                            | K 1 10 D-s2, d2 [kl. 2 beklædning]             |
-| Udvendige vægbeklædning                 | K1 10 D-s2,d2 [kl. 2 beklædning] eller ydervæg med overfladeklasse D-s2,d2 [kl. B materiale] | K1 10 B-s1, d0 [kl. 1 beklædning]              |
-| Udvendige tagdækning                    | BROOF (t2) [kl. T tagdækning]   | BROOF (t2) [kl. T tagdækning]        
+| Trappe  [4.9](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Trapper#34d0a140-daf3-426d-b5b0-3830f9ecbc63)                                 | D-s2,d2 [kl. B materiale]                                                                    | D-s2,d2 [kl. B materiale]                      |
+| indvendig loftbeklædning [4.7](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Væg-og-loftkonstruktioner#d7e375d1-52fe-439b-80f2-329bced97896)               | K1 10 D-s2, d2 [kl. 2 beklædning]                                                            | K 1 10 D-s2, d2 [kl. 2 beklædning]             |
+| indvendig Vægbeklædning [4.8](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Indvendige-overflader#69570296-89a3-4cc1-b66b-a209c5aaf16e)                | K1 10 D-s2, d2 [kl. 2 beklædning]                                                            | K 1 10 D-s2, d2 [kl. 2 beklædning]             |
+| Udvendige vægbeklædning [4.3](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Udvendige-vægoverflader#e7d47feb-27d8-43ed-8461-7c8f3a8e6f5e)                | K1 10 D-s2,d2 [kl. 2 beklædning] eller ydervæg med overfladeklasse D-s2,d2 [kl. B materiale] | K1 10 B-s1, d0 [kl. 1 beklædning]              |
+| Udvendige tagdækning  [4.4](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Tagdækning#d2582a31-e7ff-4f9f-8a55-27cc7f97895f)                  | Ingen krav  | Ingen krav       
 
 ### Konstruktioner:
 
