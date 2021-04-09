@@ -33,6 +33,12 @@ BD 60: f.eks. to lag gips, lægter i træ eller stål med isolering imellem + to
 
 ### Ventilation:
 
+I beboelsesrum såvel som i boligen totalt skal der til enhver tid være en udelufttilførsel på mindst 0,30 l/s pr. m² opvarmet etageareal [§ 443](https://bygningsreglementet.dk/Tekniske-bestemmelser/22/Krav/443_446#b3d9f5d0-acec-44a1-923b-00bafd9a6332)
+
+**Køkken:** [§ 443 stk.3+4](https://bygningsreglementet.dk/Tekniske-bestemmelser/22/Krav/443_446#b3d9f5d0-acec-44a1-923b-00bafd9a6332) Emhætten skal have regulerbar, mekanisk udsugning, afkast til det fri. emopfangsevne på mindst 75 pct. Udsugningen i køkkener skal kunne forøges til mindst 20 l/s.
+
+**Bad:** Udsugning fra bade- og wc-rum i boliger skal kunne forøges til mindst 15 l/s. 
+
 ### Lyd:
 Skal overholde klasse C i DS 490 [§ 369](https://bygningsreglementet.dk/Tekniske-bestemmelser/17/Krav/369_373#ed3466eb-01dd-4fab-89e6-d0658e30078c)
 
