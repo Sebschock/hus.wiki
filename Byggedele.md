@@ -31,6 +31,16 @@ BD 60: f.eks. to lag gips, lægter i træ eller stål med isolering imellem + to
 
 ### Konstruktioner:
 
+Udbøjning:
+
+|                   | Udbøjning |
+|-------------------|-----------|
+| Tagkonstruktioner | l/400     |
+| Bjælkelag         | l/600     |
+
+Kilde: [7.2 DK NA](https://www.ds.dk/media/8d8b0932119cf58/ds-en-1995-1-1-2019-dk-na-rev-2019-09-10.pdf?la=da)
+
+
 ### Ventilation:
 
 I beboelsesrum såvel som i boligen totalt skal der til enhver tid være en udelufttilførsel på mindst 0,30 l/s pr. m² opvarmet etageareal [§ 443](https://bygningsreglementet.dk/Tekniske-bestemmelser/22/Krav/443_446#b3d9f5d0-acec-44a1-923b-00bafd9a6332)
