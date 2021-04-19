@@ -34,10 +34,10 @@ Udbøjning:
 
 |                   | Udbøjning | Last       | Kontruktion                          |
 |-------------------|-----------|------------|--------------------------------------|
-| Tagkonstruktioner | l/400     | 0,90 kN/m2 | 45x295 med 1 meter mellemrum [Træ75] |
-| Bjælkelag         | l/600     | 1,5kN/m 2  |                                      |
+| Tagkonstruktioner [7.2 DK] | l/400     | 0,90 kN/m2 | 45x295 med 1 meter mellemrum [Træ75] |
+| Bjælkelag     [7.2 DK, 7.3.3(2)]    | l/600     | 1,5kN/m 2  |                                      |
 
-Kilde: [7.2 DK NA](https://www.ds.dk/media/8d8b0932119cf58/ds-en-1995-1-1-2019-dk-na-rev-2019-09-10.pdf?la=da)
+Kilde: [7.2 DK](https://www.ds.dk/media/8d8b0932119cf58/ds-en-1995-1-1-2019-dk-na-rev-2019-09-10.pdf?la=da)
 Træ 75: Bjælker, loft og isolering: 0,35 kN/m2 + Tungt tag inkl. lægter/tagunderlag: 0,55 kN/m2 = 0,90 kN/m2
 
 ### Ventilation:
