@@ -1,6 +1,6 @@
 ## Krav:
 
-- [ ] [1.3.1.4 Dokumentation for brandforhold](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav)
+- [ ] [1.3.1.4 Dokumentation for brandforhold](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Krav) [Præ accepteret løsning](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse?Layout=ShowAll)
 - [ ] [6.1](https://bygningsreglementet.dk/Tekniske-bestemmelser/05/Vejledninger/Generel_Brand/Enfamiliehuse/Udarbejdelse-af-DKV-plan#f10f524e-3f76-478c-b496-8c928c3d3036) For enfamiliehuse skal der udarbejdes en DKV-plan (drift-, kontrol- og vedligeholdelsesplan)
 - [ ] Statiske beregninger
 - [ ] Energiberegninger
