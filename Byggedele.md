@@ -57,6 +57,12 @@ Skal overholde klasse C i DS 490 [§ 369](https://bygningsreglementet.dk/Teknisk
 | Mellem fælles opholdsrum indbyrdes  | ≥ 55 |
 | Dør mellem bolig og fællesrum       | ≥ 32 |
 
+
+---------
+
+https://lohke.dk/lifte2/product/569-manitou-man-go12
+https://lohke.dk/byggemateriel2/category/212-minikran
+
 ## Ydervægge
 
 
