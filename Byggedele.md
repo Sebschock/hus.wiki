@@ -70,6 +70,9 @@ https://www.froeslev.dk/da/vores-trae/froeslev-brandimpraegnering/
 Med bagvedliggende brandbeskyttelse:
 https://www.superwood.dk/app/uploads/2021/02/SW12-AART-S-M-L-27x145-mm.pdf
 
+Brandbeskyttet vindspærre:
+https://www.isola-platon.dk/produkter/vegg/vindsperre/isola-firecurb-soft-1-90x50m
+
 ## Vinduer
 https://www.kronevinduer.dk
 
