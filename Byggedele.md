@@ -64,6 +64,9 @@ https://lohke.dk/lifte2/product/569-manitou-man-go12
 https://lohke.dk/byggemateriel2/category/212-minikran
 
 ## Ydervægge
+https://www.froeslev.dk/da/vores-trae/froeslev-brandimpraegnering/
+
+Med bagvedliggende brandbeskyttelse:
 https://www.superwood.dk/app/uploads/2021/02/SW12-AART-S-M-L-27x145-mm.pdf
 
 ## Vinduer
