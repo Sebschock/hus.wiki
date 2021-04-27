@@ -64,6 +64,7 @@ https://lohke.dk/lifte2/product/569-manitou-man-go12
 https://lohke.dk/byggemateriel2/category/212-minikran
 
 ## Ydervægge
+Sibirisk og Europæisk lærk, klasse B-s1,d0
 https://www.froeslev.dk/da/vores-trae/froeslev-brandimpraegnering/
 
 Med bagvedliggende brandbeskyttelse:
