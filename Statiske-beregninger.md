@@ -8,8 +8,10 @@ Enfamiliehuset bliver opført i Tærrænkategori III Forstad eller industriområ
 Husets svare til: SBI anvisning 254, 2.2.1: 1- og 2-etagers huse med saddeltag (15-30 graders taghældningen). Værdier fra tabllerne i SBI anvisningen bruges derfor til at udregne vindlaster på huset.
 
 
-Opadrettede laster:
+Opadrettede laster langs facaderne:
 `5.5 kN/m * 11 m = 60.5 kN`
+
+Ved hushjørne: `12.3kN`
 _Tabel 3_
 
 
