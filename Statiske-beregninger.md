@@ -40,11 +40,11 @@ Kun i etageadskillelsen imellem stue og soveværelse benyttes den fulde spændvi
 
 ## Tag
 
-Der monteres et tungt saddeltag med 30 graders hældning. Lysvidden på taget er 3800mm.
+Der monteres et tungt saddeltag med 30 graders hældning. Lysvidden på taget er 3800mm. Der regnes med et tungt tag: 0.55kN/m2, egenlast af isolering og loftsbeklædning: 0.25 kN/m2, Snelast: 1.2 kN/m2 dvs. total last på 2kN/m2.
 
 ### Spær
 
-Spærrene i taget dimensioneres så Eurocode 5's krav om en maksimal nedbøjning på `l/400` overholdes. Spærrene dimensioneres efter et tungt tag `0.55 kN/m2`. Der benyttes c24 45x295 mm spærtræ monteret med en afstand på 1000mm cc. Det giver js [Træ 77, Tabel 4A og Tabel 2] en maksimal lysvidde på `3970*1.07=4248mm > 3800mm` kravet for `l/400` er dermed overholdt.
+Spærrene i taget dimensioneres så Eurocode 5's krav om en maksimal nedbøjning på `l/400` overholdes. Der benyttes c24 45x295 mm spærtræ monteret med en afstand på 1000mm cc. Det giver jf [Træ 77, Tabel 4A og Tabel 2] en maksimal lysvidde på `3970*1.07=4248mm > 3800mm` kravet for `l/400` er dermed overholdt.
 
 ### Kipbjælke
 
