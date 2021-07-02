@@ -31,7 +31,7 @@ Gavl: `(25kN+(35kN-25kN)/(9m-6m)*(8m-6m)= 32 kN`
 
 Etageadskillelsen udføres af 150x175 c24 Douglas bjælker monteret med en afstand på 600mm cc. Bjælkelaget dimensioneres så den maksimale nedbøjning er `w=l/600` [Eurocode 5 7.3.3(2)] ved nyttelast 1.5nK/m2.
 
-Elasticitetsmodulet for Douglas c24 er 11 GPa [1985 Nepveu (INRA) - Blachon (FCBA, formerly CTBA) study]. Den maksimale spændvidde på bjælkelaget udregnes til 4700 mm.
+Elasticitetsmodulet for Douglas c24 er 11 GPa [1985 Nepveu (INRA) - Blachon (FCBA, formerly CTBA) study]. Den maksimale spændvidde på bjælkelaget udregnes til 4700 mm. Der regnes ikke med dynamiske effekter af bjælesamlingerne og de betragtes udregningsmæssigt som var de simpelt understøttede.
 
 Kun i etageadskillelsen imellem stue og soveværelse benyttes den fulde spændvidde.
 
@@ -41,9 +41,19 @@ Kun i etageadskillelsen imellem stue og soveværelse benyttes den fulde spændvi
 Der monteres et tungt saddeltag med 30 graders hældning. Lysvidden på taget er 3800mm.
 
 ### Spær
+
 Spærrene i taget dimensioneres så Eurocode 5's krav om en maksimal nedbøjning på `l/400` overholdes. Spærrene dimensioneres efter et tungt tag `0.55 kN/m2`. Der benyttes c24 45x295 mm spærtræ monteret med en afstand på 1000mm cc. Det giver js [Træ 77, Tabel 4A og Tabel 2] en maksimal lysvidde på `3970*1.07=4248mm > 3800mm` kravet for `l/400` er dermed overholdt.
 
 ### Kipbjælke
+
+Som en del af bindingsværket benyttes to 200mmx200mm Douglas C24 bjælker som kipbjkæler. Bjælkenerne samles med de lodrette søjler med tapsamlinger og over en af stolperne samles de to kipbjælker med en traditionel hagebladssamling, som sikre de to bjælker fra at trække sig fra hinanden. Det længste frie spænd som kipbjælkerne understøtter er 3700mm
+
+Konservativt udregnes nedbøjningen af kipbjælkerne som var de simpelt understøttede (det vil sige at styrken som opnås ved tap- og hagebladssamlingerne medregnes ikke).
+
+Den maksimale tilladelige spændvidde udregnes til 5000mm > 3700mm (Belastning: `8m/2 * 0.5kN/m2 * 5m = 11kN`, Moment of inertia, mm^4: (200*200^3)/12=133m^4 maks nedbøjning: (5/384)*11kN*5m^3 / (9GPa*133m^4) * 1000mm/m = 12.3 mm < 5000/400).
+
+ 
+
 
 ### Afstivning af tagflade
 
