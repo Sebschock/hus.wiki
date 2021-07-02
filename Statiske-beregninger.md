@@ -29,11 +29,21 @@ Gavl: `(25kN+(35kN-25kN)/(9m-6m)*(8m-6m)= 32 kN`
 
 ## Etageadskillelse
 
-...
+Etageadskillelsen udføres af 150x175 c24 Douglas bjælker monteret med en afstand på 600mm cc. Bjælkelaget dimensioneres så den maksimale nedbøjning er `w=l/600` [Eurocode 5 7.3.3(2)] ved nyttelast 1.5nK/m2.
+
+Elasticitetsmodulet for Douglas c24 er 11 GPa [1985 Nepveu (INRA) - Blachon (FCBA, formerly CTBA) study]. Den maksimale spændvidde på bjælkelaget udregnes til 4700 mm.
+
+Kun i etageadskillelsen imellem stue og soveværelse benyttes den fulde spændvidde.
+
 
 ## Tag
 
-...
+Der monteres et tungt saddeltag med 30 graders hældning. Lysvidden på taget er 3800mm.
+
+### Spær
+Spærrene i taget dimensioneres så Eurocode 5's krav om en maksimal nedbøjning på `l/400` overholdes. Spærrene dimensioneres efter et tungt tag `0.55 kN/m2`. Der benyttes c24 45x295 mm spærtræ monteret med en afstand på 1000mm cc. Det giver js [Træ 77, Tabel 4A og Tabel 2] en maksimal lysvidde på `3970*1.07=4248mm > 3800mm` kravet for `l/400` er dermed overholdt.
+
+### Kipbjælke
 
 ### Afstivning af tagflade
 
