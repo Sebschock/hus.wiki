@@ -1,4 +1,6 @@
-Kilder: SBI anvisning 254
+Kilder: 
+SBI anvisning 254
+Træhåndbog 75, 2020
 
 ## Laster
 
