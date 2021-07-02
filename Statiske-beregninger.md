@@ -50,7 +50,7 @@ Som en del af bindingsværket benyttes to 200mmx200mm Douglas C24 bjælker som k
 
 Konservativt udregnes nedbøjningen af kipbjælkerne som var de simpelt understøttede (det vil sige at styrken som opnås ved tap- og hagebladssamlingerne medregnes ikke).
 
-Den maksimale tilladelige spændvidde udregnes til 5000mm > 3700mm (Belastning: `8m/2 * 0.5kN/m2 * 5m = 11kN`, Moment of inertia, mm^4: (200*200^3)/12=133m^4 maks nedbøjning: (5/384)*11kN*5m^3 / (9GPa*133m^4) * 1000mm/m = 12.3 mm < 5000/400).
+Den maksimale tilladelige spændvidde udregnes til 5000mm > 3700mm (Belastning: `8m/2 * 0.5kN/m2 * 5m = 11kN`, Moment of inertia, mm^4: `(200*200^3)/12=133m^4` maks nedbøjning: `(5/384)*11kN*5m^3 / (9GPa*133m^4) * 1000mm/m = 12.3 mm < 5000/400)`.
 
  
 
